@@ -1,0 +1,1 @@
+proxmox_api_token = "3f79373c-adf5-4bd8-a43a-b42a7553d52e"
